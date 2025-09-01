@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thank You</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        .center {
+            min-height: 60vh;
+            display: grid;
+            place-items: center;
+            text-align: center
+        }
+    </style>
+</head>
+
+<body>
+    <section class="section center" data-reveal>
+        <div>
+            <h1 class="section-title">Thank you! 🎉</h1>
+            <p>Form submitted successfully.</p>
+            <a class="btn" href="index.html#home">Back to Home</a>
+        </div>
+    </section>
+    <footer class="footer">
+        <p>© <span id="year"></span> Jay Keshvala</p>
+    </footer>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
